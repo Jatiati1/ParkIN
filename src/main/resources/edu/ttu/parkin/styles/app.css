@@ -1,0 +1,120 @@
+/* Shared JavaFX theme and the map's floating controls. */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-background-color: white;
+    -fx-focus-color: #0067b8;
+    -fx-faint-focus-color: transparent;
+}
+.button, .hyperlink, .menu-button { -fx-cursor: hand; }
+.map-pin {
+    -fx-background-color: transparent; -fx-background-radius: 7; -fx-padding: 2;
+    -fx-border-color: transparent; -fx-border-radius: 7; -fx-border-width: 1;
+}
+.map-pin:hover { -fx-background-color: rgba(255,255,255,.7); }
+.map-pin:focus-visible { -fx-border-color: #555; -fx-border-style: dashed; }
+.map-pin:selected {
+    -fx-border-color: #353188; -fx-border-style: solid; -fx-background-color: rgba(255,255,255,.7);
+}
+.map-pin:disabled { -fx-cursor: default; -fx-opacity: 1; -fx-background-color: transparent; }
+.icon { -fx-fill: #292626; }
+.line-icon {
+    -fx-fill: transparent;
+    -fx-stroke: #292626;
+    -fx-stroke-line-cap: round;
+    -fx-stroke-line-join: round;
+    -fx-stroke-width: 1.7;
+}
+.profile-avatar {
+    -fx-pref-width: 50;
+    -fx-pref-height: 50;
+    -fx-padding: 0;
+    -fx-background-radius: 25;
+    -fx-background-color: #d7d5d5;
+    -fx-border-color: #a6a5a5;
+    -fx-border-radius: 25;
+}
+.profile-avatar > .label { -fx-padding: 0; -fx-alignment: center; -fx-graphic-text-gap: 0; }
+.profile-avatar > .label .icon { -fx-fill: #aaa8a8; -fx-scale-x: 1.75; -fx-scale-y: 1.75; }
+.profile-avatar > .arrow-button, .profile-avatar > .arrow-button > .arrow { -fx-padding: 0; }
+.profile-avatar:focused { -fx-border-color: #696666; }
+.map-key {
+    -fx-background-color: rgba(204,202,202,0.95);
+    -fx-padding: 10 14;
+    -fx-text-fill: #161414;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+}
+.parking-dock {
+    -fx-background-color: #242223;
+    -fx-background-radius: 17;
+    -fx-padding: 13 19;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,.22), 12, 0, 0, 3);
+}
+.dock-with-detail { -fx-padding: 0; -fx-background-color: #151515; }
+.dock-trigger, .dock-nav {
+    -fx-background-radius: 9;
+    -fx-background-color: #999495;
+    -fx-border-color: #787375;
+    -fx-border-radius: 9;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,.28), 3, 0, 0, 2);
+}
+.dock-trigger {
+    -fx-pref-height: 57;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 24;
+    -fx-font-weight: bold;
+    -fx-graphic-text-gap: 15;
+}
+.dock-trigger .line-icon { -fx-stroke: #e4e1e1; }
+.lot-trigger { -fx-font-family: "Segoe UI"; }
+.dock-nav { -fx-pref-height: 53; -fx-padding: 6; }
+.dock-nav .home-circle { -fx-fill: #272425; }
+.nav-home .icon { -fx-fill: #aaa4a6; }
+.nav-bookmark .icon { -fx-fill: white; -fx-scale-x: 1.5; -fx-scale-y: 1.45; }
+.nav-info .line-icon { -fx-scale-x: 1.15; -fx-scale-y: 1.15; }
+.dock-with-detail > .dock-navigation {
+    -fx-background-color: #333132;
+    -fx-background-radius: 12 12 16 16;
+    -fx-padding: 9 19;
+}
+.dock-trigger:hover, .dock-nav:hover { -fx-background-color: #aaa4a6; }
+.dock-trigger:focused, .dock-nav:focused, .permit-row:focused, .lot-row:focused, .sheet-link:focused {
+    -fx-border-color: white;
+    -fx-border-radius: 8;
+}
+.picker-panel {
+    -fx-background-color: #969193;
+    -fx-background-radius: 9;
+    -fx-padding: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,.3), 4, 0, 0, 2);
+}
+.permit-row, .lot-row {
+    -fx-alignment: center-left;
+    -fx-background-color: transparent;
+    -fx-background-radius: 7;
+    -fx-padding: 3 5;
+    -fx-text-fill: white;
+    -fx-font-size: 19;
+    -fx-font-weight: bold;
+    -fx-graphic-text-gap: 14;
+}
+.permit-row:hover, .lot-row:hover { -fx-background-color: #7b7678; }
+.permit-code {
+    -fx-min-width: 45; -fx-min-height: 42; -fx-pref-width: 45; -fx-pref-height: 42;
+    -fx-padding: 8 2 3 2; -fx-background-radius: 7; -fx-background-color: #bcbaba;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,.35), 3, 0, 0, 2);
+}
+.permit-letter, .permit-suffix { -fx-fill: white; -fx-font-weight: bold; }
+.permit-letter { -fx-font-size: 21; }
+.permit-suffix { -fx-font-size: 11; }
+.sheet-link {
+    -fx-text-fill: white; -fx-underline: true; -fx-background-color: transparent;
+    -fx-padding: 5; -fx-font-size: 13;
+}
+.permit-reference { -fx-text-fill: white; -fx-font-size: 12; -fx-padding: 8 0 0 0; }
+.lot-row { -fx-font-size: 15; -fx-padding: 8; }
+.lot-scroll, .lot-scroll > .viewport { -fx-background-color: transparent; -fx-padding: 0; }
+.picker-empty, .dock-feedback { -fx-text-fill: white; -fx-padding: 5 8; }
+.picker-panel .text-field { -fx-background-radius: 5; -fx-padding: 8 10; }

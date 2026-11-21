@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ParkIN: run",
+      "type": "shell",
+      "command": "mvn",
+      "args": ["javafx:run"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "ParkIN: test",
+      "type": "shell",
+      "command": "mvn",
+      "args": ["test"],
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}

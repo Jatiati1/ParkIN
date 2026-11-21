@@ -1,0 +1,88 @@
+.figma-detail {
+    -fx-background-color: linear-gradient(to bottom right, #181818, #0b0b0b);
+    -fx-background-radius: 24;
+    -fx-padding: 12 18 10 18;
+    -fx-spacing: 7;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.30), 22, 0.12, 0, 6);
+    -fx-font-family: "Segoe UI";
+}
+.figma-detail .sheet-lot-code { -fx-background-radius: 13; -fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: white; }
+.figma-detail .sheet-code-red { -fx-background-color: #e51122; }
+.figma-detail .sheet-code-gold { -fx-background-color: #dba710; }
+.figma-detail .sheet-lot-title { -fx-text-fill: #f6f6f6; -fx-font-size: 20px; -fx-font-weight: bold; }
+.figma-detail .sheet-lot-subtitle { -fx-text-fill: #bcbcbc; -fx-font-size: 12px; }
+.figma-detail .sheet-close {
+    -fx-background-color: #282828; -fx-background-radius: 30; -fx-text-fill: #e5e5e5;
+    -fx-font-size: 25px; -fx-padding: -2 0 0 0; -fx-min-width: 32; -fx-min-height: 32;
+    -fx-pref-width: 32; -fx-pref-height: 32; -fx-max-width: 32; -fx-max-height: 32; -fx-cursor: hand;
+}
+.figma-detail .sheet-divider .line { -fx-border-color: #383838; -fx-border-width: 0.5; }
+.figma-detail .sheet-metric-number { -fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold; }
+.figma-detail .sheet-metric-total { -fx-text-fill: #d0d0d0; -fx-font-size: 11px; }
+.figma-detail .sheet-metric-caption { -fx-text-fill: #f1f1f1; -fx-font-size: 12px; }
+.figma-detail .sheet-metric-percent { -fx-font-size: 12px; -fx-font-weight: bold; }
+.figma-detail .sheet-chart-panel { -fx-padding: 10 10 2 10; -fx-background-color: #202020; -fx-background-radius: 15; }
+.figma-detail .sheet-chart-title { -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #e9e9e9; }
+.figma-detail .sheet-chart-note { -fx-font-size: 10px; -fx-text-fill: #bbb; }
+.figma-detail .figma-trend { -fx-padding: 0; -fx-background-color: transparent; }
+.figma-detail .figma-trend .chart-content { -fx-padding: 2 0 0 0; }
+.figma-detail .figma-trend .chart-plot-background { -fx-background-color: transparent; }
+.figma-detail .figma-trend .axis { -fx-tick-label-fill: #d5d5d5; -fx-font-size: 9px; -fx-border-color: transparent; }
+.figma-detail .figma-trend .axis-tick-mark { -fx-stroke: transparent; }
+.figma-detail .figma-trend .chart-horizontal-grid-lines { -fx-stroke: #3b3434; -fx-stroke-width: 0.65; }
+.figma-detail .figma-trend .chart-series-area-line { -fx-stroke-width: 2px; }
+.figma-detail .figma-trend .chart-area-symbol { -fx-background-radius: 10; -fx-padding: 3; }
+.figma-detail .trend-red .chart-area-symbol { -fx-background-color: #ef1b2d; }
+.figma-detail .trend-green .chart-area-symbol { -fx-background-color: #54d25b; }
+.figma-detail .trend-red .chart-series-area-line { -fx-stroke: #ef1b2d; }
+.figma-detail .trend-red .chart-series-area-fill { -fx-fill: linear-gradient(to bottom, rgba(239,27,45,0.27), rgba(239,27,45,0.025)); }
+.figma-detail .trend-green .chart-series-area-line { -fx-stroke: #54d25b; }
+.figma-detail .trend-green .chart-series-area-fill { -fx-fill: linear-gradient(to bottom, rgba(84,210,91,0.25), rgba(84,210,91,0.025)); }
+.figma-detail .sheet-updated { -fx-text-fill: #aaa; -fx-font-size: 10px; }
+.figma-detail .sheet-refresh {
+    -fx-background-color: #252525; -fx-background-radius: 22; -fx-text-fill: #f3f3f3;
+    -fx-font-size: 11px; -fx-padding: 5 14; -fx-cursor: hand;
+}
+.figma-detail .sheet-small-action { -fx-background-color: transparent; -fx-text-fill: #d4d4d4; -fx-font-size: 10px; -fx-padding: 0; -fx-cursor: hand; }
+.figma-detail .sheet-demo-note { -fx-font-size: 9px; -fx-text-fill: #888; }
+.figma-detail .button:hover { -fx-opacity: 0.8; }
+.figma-detail .button:focused { -fx-border-color: #aaa; -fx-border-radius: 8; }
+
+.information-screen { -fx-background-color: #101010; -fx-font-family: "Segoe UI"; }
+.information-screen .information-header {
+    -fx-padding: 15 20 14 20;
+    -fx-background-color: linear-gradient(to bottom right, #141415, #080809 65%, #1c1c1d);
+    -fx-border-color: transparent transparent #cf1627 transparent; -fx-border-width: 0 0 2 0;
+}
+.info-brand-white, .info-brand-red { -fx-font-size: 32; -fx-font-weight: bold; }
+.info-brand-white { -fx-text-fill: white; }
+.info-brand-red { -fx-text-fill: #f22732; }
+.information-screen .information-scroll, .information-screen .information-scroll > .viewport {
+    -fx-background-color: #101010; -fx-background-insets: 0; -fx-padding: 0;
+}
+.information-title { -fx-font-size: 32; -fx-font-weight: bold; -fx-text-fill: white; }
+.information-intro { -fx-font-size: 15; -fx-text-fill: #c6c6ca; }
+.information-card {
+    -fx-padding: 13 18; -fx-background-radius: 15;
+    -fx-background-color: linear-gradient(to bottom right, #272729, #1b1b1d);
+}
+.rules-card { -fx-border-color: transparent transparent transparent #df1921; -fx-border-width: 0 0 0 6; -fx-border-radius: 14; }
+.information-card .separator .line { -fx-border-color: #48484b; -fx-border-width: 1 0 0 0; }
+.information-section-title { -fx-font-size: 18; -fx-text-fill: white; -fx-font-weight: bold; }
+.information-row-title { -fx-font-size: 14; -fx-text-fill: #eeeeef; -fx-font-weight: bold; }
+.information-body { -fx-font-size: 14; -fx-text-fill: #d4d4d7; }
+.quick-tile {
+    -fx-min-height: 86; -fx-pref-height: 86; -fx-max-height: 86; -fx-background-color: #333336; -fx-background-radius: 10;
+    -fx-padding: 5 3; -fx-text-fill: white; -fx-font-size: 14; -fx-graphic-text-gap: 2;
+}
+.guide-glyph { -fx-stroke: #f0f0f1; -fx-fill: transparent; -fx-stroke-width: 1.8; -fx-stroke-line-cap: round; -fx-stroke-line-join: round; }
+.tech-glyph { -fx-fill: #ca1522; -fx-stroke: #ededee; -fx-stroke-width: 1; }
+.rule-symbol { -fx-min-width: 24; -fx-alignment: center; -fx-text-fill: #ff4450; -fx-font-size: 19; }
+.accessible-symbol { -fx-text-fill: #4e9cf6; }
+.permit-chip { -fx-background-color: #414144; -fx-background-radius: 20; -fx-padding: 6 12; -fx-text-fill: white; -fx-font-size: 12; }
+.quick-tile:hover, .permit-chip:hover { -fx-background-color: #49494c; }
+.info-resource { -fx-background-color: transparent; -fx-text-fill: #ff5360; -fx-padding: 4 2; }
+.info-resource:hover { -fx-underline: true; }
+.information-card .button:focused { -fx-border-color: #bcbcc0; -fx-border-radius: 9; }
+.information-screen .scroll-bar:vertical, .information-screen .scroll-bar:vertical .track { -fx-background-color: #161616; }
+.information-screen .scroll-bar:vertical .thumb { -fx-background-color: #555; -fx-background-radius: 5; }

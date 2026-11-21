@@ -1,0 +1,80 @@
+/* Figma sign-in styles, scoped so the map keeps its own visual treatment. */
+.figma-sign-in {
+    -fx-background-color: white;
+    -fx-font-family: "Segoe UI";
+}
+.figma-sign-in .microsoft-wordmark {
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #737373;
+}
+.figma-sign-in .login-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #242424;
+}
+.figma-sign-in .login-email {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent transparent #0067b8 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-radius: 0;
+    -fx-padding: 8 0 7 0;
+    -fx-font-size: 17px;
+    -fx-text-fill: #313131;
+    -fx-prompt-text-fill: #666666;
+    -fx-highlight-fill: #0067b8;
+}
+.figma-sign-in .login-email:focused {
+    -fx-border-width: 0 0 2 0;
+    -fx-padding: 8 0 6 0;
+}
+.figma-sign-in .login-body {
+    -fx-text-fill: #4d4d4d;
+    -fx-font-size: 14px;
+}
+.figma-sign-in .login-link {
+    -fx-text-fill: #0067b8;
+    -fx-font-size: 14px;
+    -fx-padding: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+    -fx-underline: false;
+}
+.figma-sign-in .login-link:hover { -fx-underline: true; }
+.figma-sign-in .login-link:focused { -fx-border-color: #0067b8; }
+.figma-sign-in .login-next {
+    -fx-background-color: #0067b8;
+    -fx-background-radius: 0;
+    -fx-background-insets: 0;
+    -fx-border-color: #ff2435;
+    -fx-border-width: 2;
+    -fx-border-radius: 0;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: normal;
+    -fx-padding: 6 22;
+}
+.figma-sign-in .login-next:hover { -fx-background-color: #005da6; }
+.figma-sign-in .login-next:focused {
+    -fx-border-color: #ff2435, #202020;
+    -fx-border-insets: 0, -4;
+    -fx-border-radius: 0;
+    -fx-border-width: 2, 1;
+}
+.figma-sign-in .login-error {
+    -fx-text-fill: #b32424;
+    -fx-font-size: 12px;
+}
+.figma-sign-in .login-help {
+    -fx-text-fill: #555555;
+    -fx-font-size: 12px;
+    -fx-line-spacing: 2;
+}
+.figma-sign-in .login-clarification {
+    -fx-text-fill: #777777;
+    -fx-font-size: 11px;
+    -fx-text-alignment: center;
+}
